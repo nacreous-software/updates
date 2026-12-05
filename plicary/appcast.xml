@@ -3,6 +3,69 @@
     <channel>
         <title>Plicary</title>
         <item>
+            <title>0.5.0-beta.19</title>
+            <pubDate>Sun, 06 Dec 2026 02:03:39 +0800</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>0.5.0-beta.19</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Plicary 0.5.0 beta 19
+
+The fifth beta of Plicary, a file manager for the Mac. It needs macOS 15 Sequoia or later, and runs natively on both Apple silicon and Intel Macs.
+
+## New
+
+- **Colours of your own** (Settings › Appearance › Colour): the title bar, the window background (toolbar, Folder Tree and status bar), and the highlight of the active and the inactive list pane.
+- **Lucide icons:** the icon picker has a Lucide tab with all its icons, for toolbar buttons, menus and the Folder Tree. The default toolbars use them.
+- **Folder Tree, opening and closing:**
+  - Collapse Except Path to Current Folders closes the open folders that don't lead to the folders in the File Lists, and hides the others beside the path.
+  - Click a chevron with ⌘ to collapse the others, with ⇧⌘ to show all subfolders, with ⌥ to open or close everything below.
+  - Folders open below a folder stay open when it is closed and opened again.
+- **Folder Tree, long names:** a name cut short is drawn whole, faintly, to the left of its icon; and the tree scrolls sideways.
+- **Devices:** the computers under Network are now Devices. Remove from Devices disconnects as well, and Forget Disconnected Devices clears the ones you're not connected to.
+- **Favorites:** ⌃⌘T adds the folder to Favorites, or takes it out.
+- **View › Load Default Window Layout** brings back the window layout Plicary came with.
+- **Path bar:** drag a folder's name to a tab bar or the Favorites Bar.
+
+## Better
+
+- Page Up and Page Down move the selection.
+- "/" in the Folder Tree opens Go to Folder/File in the active pane.
+- Refresh is ⌥⌘R.
+- Settings: each setting's button back to what Plicary came with is now Default; Save as Custom and Restore Custom have icons, and a Shift-click on Restore Default… skips the question.
+- Settings › Folder Tree is rearranged, with Root Items first.
+- The Hidden Files toolbar button shows an open or a closed eye.
+- The light under the pointer stays with its item while the list changes.
+
+## Fixed
+
+- A double click on a coloured title bar zooms the window, as on any other.
+- The Name Conflicts window draws its list while it scrolls.
+- A device keeps the name it was connected with.
+
+## Good to know
+
+This beta works for 90 days from when it was built. In its last 7 days Plicary reminds you to update; after that it offers only the newer version. A newer beta comes through the updates. The Beta Terms are in Help › Beta Terms.
+
+## Known issues
+
+- An item in the iCloud Drive Trash that has no record of where it came from can't be put back from Plicary; put it back in Finder.
+- A key that another app takes for itself as a system-wide shortcut never reaches Plicary.
+- A search for an exact phrase may miss a file made moments ago, until Spotlight has indexed it fully.
+- Plicary is in English only for now.
+
+## Feedback
+
+Tell us what works and what doesn't with Help › Send Feedback, or write to plicary@nacreous.dev. If Plicary quits unexpectedly, the crash report in `~/Library/Logs/DiagnosticReports` helps us find why.
+]]></description>
+            <enclosure url="https://updates.nacreous.dev/plicary/Plicary-0.5.0-beta.19.zip" length="14443834" type="application/octet-stream" sparkle:edSignature="uKXqykk52EiebWjs5zp+dczXM/Kze6mWd9yB8aa7PK3S0v88/MlnK1h0thUwE3W4mTARe8W88dv2z4AVrmHDDA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://updates.nacreous.dev/plicary/Plicary19-18.delta" sparkle:deltaFrom="18" length="2744162" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mPesK4OAMt+pOeOQ/h2WfiQpq2080aFIfGUDpuOMl4cJmEaf/5PwsHljvISb8SeP9cUyxRG7bvuYVsh4NiTpBw=="/>
+                <enclosure url="https://updates.nacreous.dev/plicary/Plicary19-17.delta" sparkle:deltaFrom="17" length="3987338" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ItQB9V6QdtukdRBPRGYn/oyfIP/K+RZpmedpVinNWvun3CrGvHkIvuxDElMVWrUF0nad78WPsu4WKcVSOwCgCg=="/>
+                <enclosure url="https://updates.nacreous.dev/plicary/Plicary19-16.delta" sparkle:deltaFrom="16" length="4025902" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cBUglOezphvPzwqhV/LM+A95UcL+p5mndjhp4S/6i4FvqDXSaspElw+58YWP4l63bm6E1+9pECZHG6fA7BumBg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.5.0-beta.18</title>
             <pubDate>Fri, 04 Dec 2026 01:16:06 +0800</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -105,63 +168,6 @@ Tell us what works and what doesn't with Help › Send Feedback, or write to pli
             <sparkle:deltas>
                 <enclosure url="https://updates.nacreous.dev/plicary/Plicary17-16.delta" sparkle:deltaFrom="16" length="1569686" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ntk5uMrS4B/eYinxVpfa91eVSkrTT0EIzFxIFRIzOzrH0qXwEMlJg43Nq3wN9oXX7wG2XtdrFzRr4mC0PF5bDg=="/>
                 <enclosure url="https://updates.nacreous.dev/plicary/Plicary17-15.delta" sparkle:deltaFrom="15" length="2265798" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fHnUB9bCzIqQuy8xKA3wwYAvJ3ekBkeibQRoueSLdoLaihELapxY15dlbAeLM05StB/3qEB9HdrVDdQa1gWZBg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.5.0-beta.2</title>
-            <pubDate>Wed, 02 Dec 2026 18:39:21 +0800</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>16</sparkle:version>
-            <sparkle:shortVersionString>0.5.0-beta.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Plicary 0.5.0 beta 2
-
-The second beta of Plicary, a file manager for the Mac. It needs macOS 15 Sequoia or later, and runs natively on both Apple silicon and Intel Macs.
-
-## Changed keys
-
-- **⌘I** opens Finder's Get Info window for the selected items. It showed the Viewer Pane's Info before.
-- **⌥⌘I** shows or hides the Viewer Pane's Info, anywhere in the window. It opened Finder's Inspector before, which is gone.
-- **⇧⌘P** shows or hides the Viewer Pane's Preview, no longer the whole pane.
-
-A shortcut you changed yourself keeps its key.
-
-## New
-
-- **Info for several items:** select two or more and the Viewer Pane's Info is about all of them together: how many of each kind, their total size, where they are, their dates, tags and permissions. Locked and Hide Extension can be changed for all of them at once, with one Undo.
-- **Viewer Pane:** Preview and Info are its two switches. It shows while one of them is on and closes when both are off.
-- **Favorites Bar:** ⌘-drag a favorite to change its place in the bar.
-- **Thumbnails and Tiles:** set their height, width and padding in Settings › File List. In the list, ⌘-scroll changes the height, and ⌘-scroll sideways the width. New settings start with smaller thumbnails and narrower tiles.
-
-## Better
-
-- Settings asks before it removes something that takes work to make again: a toolbar, a menu with items in it, several items at once, a saved folder format, or a shortcut of your own.
-- The Settings window can't be made too narrow for the page it shows.
-- Columns that size themselves are no wider than their titles need.
-
-## For scripts
-
-- `viewerPane` is gone from `pl.set` and `pl.settings`: use `viewerPreview` and `viewerInfo`. `viewerMode` can also be `"off"`.
-- `pl.revealInFinder` has no `inspector` option any more.
-- Your saved shortcuts, toolbars and menus are changed to the new names the first time this version opens.
-
-## Good to know
-
-This beta works for 90 days from when it was built. In its last 7 days Plicary reminds you to update; after that it offers only the newer version. A newer beta comes through the updates. The Beta Terms are in Help › Beta Terms.
-
-## Known issues
-
-- An item in the iCloud Drive Trash that has no record of where it came from can't be put back from Plicary; put it back in Finder.
-- A key that another app takes for itself as a system-wide shortcut never reaches Plicary.
-- Plicary is in English only for now.
-
-## Feedback
-
-Tell us what works and what doesn't with Help › Send Feedback, or write to plicary@nacreous.dev. If Plicary quits unexpectedly, the crash report in `~/Library/Logs/DiagnosticReports` helps us find why.
-]]></description>
-            <enclosure url="https://updates.nacreous.dev/plicary/Plicary-0.5.0-beta.2.zip" length="13245308" type="application/octet-stream" sparkle:edSignature="t/frL9+1e+0gaG2lj0vkjwiImSkY36ewN8ezzO/OGk/NOm7HpldvTVaxdAyxMMVwbsWz9pUsEqqZuPKI+HVHAw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://updates.nacreous.dev/plicary/Plicary16-15.delta" sparkle:deltaFrom="15" length="2149978" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="GYgA9fWvzyYzHvmWkYlVo9v2bVheiRzQhg9BbiQ7vFTuIvyEmcOKkziplHPnegqoDWAfCHsTsk4Op1KljQmtBA=="/>
             </sparkle:deltas>
         </item>
     </channel>
